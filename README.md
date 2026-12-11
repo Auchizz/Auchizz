@@ -20,8 +20,6 @@ I contributed React pages and Spring Boot controllers for bookings and support t
 
 ### Testing Singlish-to-Sinhala translation
 
-`mama dhaen vaeda karanavaa.` → **මම දැන් වැඩ කරනවා.** (“I’m working now.”)
-
 - **[Playwright suite](https://github.com/Auchizz/ITPM_ASSIGNEMENT/blob/main/tests/singlish-to-sinhala.spec.js#L46)** — I wrote 35 JavaScript tests covering everyday phrases, mixed-language input and what happens when a user clears the text.
 - **[Excel test runner](https://github.com/Auchizz/ITPM-Assignment-1/blob/main/test_automation.py#L521)** — My Python script reads cases from Excel, runs them in Chromium with Playwright and writes the actual output and result back to the workbook using openpyxl.
 
