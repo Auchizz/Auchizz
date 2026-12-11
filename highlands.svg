@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1120" height="308" viewBox="0 0 1120 308" role="img" aria-labelledby="title desc">
+  <title id="title">Auchithya Danoj — Full-stack development and test automation</title>
+  <desc id="desc">A train crosses nine arches at sunset in the Sri Lankan highlands.</desc>
+  <style>
+    text { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .handle { font-family: Consolas, 'Liberation Mono', monospace; letter-spacing: 4px; }
+    @media (prefers-reduced-motion: no-preference) {
+      .train { animation: cross 28s linear -13s infinite; }
+      .stars { animation: glow 5s ease-in-out infinite alternate; }
+    }
+    @keyframes cross {
+      from { transform: translateX(1090px); }
+      to { transform: translateX(505px); }
+    }
+    @keyframes glow { from { opacity: .48; } to { opacity: 1; } }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#151b47"/>
+      <stop offset=".5" stop-color="#69599e"/>
+      <stop offset="1" stop-color="#ffb38b"/>
+    </linearGradient>
+    <radialGradient id="horizon" cx="79%" cy="63%" r="44%" gradientTransform="translate(0 -.44) scale(1 1.7)">
+      <stop stop-color="#ffe3a9"/>
+      <stop offset=".29" stop-color="#ff9d79"/>
+      <stop offset=".55" stop-color="#cc6585" stop-opacity=".86"/>
+      <stop offset="1" stop-color="#654b96" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#0a1229"/>
+      <stop offset=".36" stop-color="#101737" stop-opacity=".97"/>
+      <stop offset=".74" stop-color="#151839" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="sun" x2="0" y2="1">
+      <stop stop-color="#fffadc"/>
+      <stop offset="1" stop-color="#ffc579"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="1120" height="308" rx="22"/></clipPath>
+    <clipPath id="track"><rect x="668" y="171" width="397" height="32"/></clipPath>
+    <path id="arch" d="M0 208h44v100h-5v-66a17 17 0 0 0-34 0v66H0z"/>
+    <path id="tree" d="M0 0l-6 18h3l-8 14h5l-10 17h13v9h6v-9h13L6 32h5L3 18h3z"/>
+    <path id="spark" d="M0-5 1-1 5 0 1 1 0 5-1 1-5 0-1-1z"/>
+    <g id="coach">
+      <rect width="34" height="12" rx="2" fill="#1c2545"/>
+      <path d="M2 2h30" stroke="#fb916a" stroke-width="2"/>
+      <path d="M4 6h26" stroke="#ffe6a2" stroke-width="3" stroke-dasharray="3 2"/>
+      <path d="M3 12h28" stroke="#0a142d" stroke-width="3"/>
+    </g>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1120" height="308" fill="url(#sky)"/>
+    <rect width="1120" height="308" fill="url(#horizon)"/>
+    <g fill="#fff2d4" class="stars">
+      <use xlink:href="#spark" x="695" y="53"/>
+      <use xlink:href="#spark" x="1038" y="39"/>
+      <circle cx="610" cy="36" r="1.5"/><circle cx="728" cy="85" r="1.4"/>
+      <circle cx="796" cy="27" r="1.2"/><circle cx="922" cy="42" r="1.6"/>
+      <circle cx="1093" cy="75" r="1.3"/><circle cx="753" cy="44" r="1"/>
+    </g>
+    <circle cx="879" cy="142" r="83" fill="#ffca9c" opacity=".14"/>
+    <circle cx="879" cy="142" r="66" fill="url(#sun)"/>
+    <path fill="#ffddb4" opacity=".55" d="M685 114l100-4 21 2 83 2zM905 128l70-4 58 4zM730 134l42-3 60 3z"/>
+    <g fill="none" stroke="#3e355c" stroke-width="2.5" stroke-linecap="round">
+      <path d="M776 88q9-2 15 5 3-8 12-10M807 71q6-1 11 4 1-6 8-8M975 94q6 0 10 5 2-6 9-7"/>
+    </g>
+    <path fill="#965884" d="M357 222l170-97 93 48 72-38 35 13 44-24 43 28 34 7 32 19 48-28 27 3 81-46 84 34v167H357z"/>
+    <path fill="#594474" d="M364 221l155-64 69-28 67 37 48-12 37 20 34 4 88 45 68-40 27-5 70-36 34 11 59-35v190H364z"/>
+    <path fill="#34345e" d="M336 271l199-113 73 21 55-13 73 32 50 38 47 16 44 18 107-45 44-35 92-37v155H336z"/>
+    <path fill="#222a50" d="M570 264l98-53 72 27 67 39 38-3 98-31 100-64 77 1v128H570z"/>
+    <!-- Nine arches, with open spans that reveal the valley behind them. -->
+    <g fill="#111b36">
+      <use xlink:href="#arch" x="668"/><use xlink:href="#arch" x="712"/>
+      <use xlink:href="#arch" x="756"/><use xlink:href="#arch" x="800"/>
+      <use xlink:href="#arch" x="844"/><use xlink:href="#arch" x="888"/>
+      <use xlink:href="#arch" x="932"/><use xlink:href="#arch" x="976"/>
+      <use xlink:href="#arch" x="1020"/>
+      <rect x="660" y="202" width="415" height="9"/>
+      <path d="M660 203h415" stroke="#ef9a7b" stroke-width="2"/>
+    </g>
+    <g clip-path="url(#track)">
+      <g class="train" transform="translate(801 0)">
+        <path d="M0 201v-7l6-8h19v15z" fill="#131d38"/>
+        <path d="M4 194l4-6h6v6zM17 188h5v6h-5z" fill="#ffdd91"/>
+        <circle cx="2" cy="197" r="1.6" fill="#fffcdf"/>
+        <use xlink:href="#coach" x="27" y="188"/>
+        <use xlink:href="#coach" x="63" y="188"/>
+        <use xlink:href="#coach" x="99" y="188"/>
+      </g>
+    </g>
+    <g fill="#0a142c">
+      <path d="M0 255l180-35 125 60 120-29 96 6 108-66 36-13 26 24 25 29 84 53 121 24H0zM912 308l48-37 45-14 32-44 48-42 35-5v142z"/>
+      <use xlink:href="#tree" transform="translate(651 152) scale(.8)"/>
+      <use xlink:href="#tree" transform="translate(623 169) scale(.7)"/>
+      <use xlink:href="#tree" transform="translate(681 173) scale(.7)"/>
+      <use xlink:href="#tree" transform="translate(1051 158) scale(1.15)"/>
+      <use xlink:href="#tree" transform="translate(1075 119) scale(1.45)"/>
+      <use xlink:href="#tree" transform="translate(1102 92) scale(1.8)"/>
+      <use xlink:href="#tree" transform="translate(1024 202) scale(.86)"/>
+    </g>
+    <rect width="1120" height="308" fill="url(#shade)"/>
+    <g fill="none" stroke="#7cf1cf" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M65 61l-10 9 10 9m19-18 10 9-10 9M79 55l-9 30"/>
+    </g>
+    <text x="112" y="78" fill="#85f1d2" font-size="24" font-weight="700" class="handle">AUCHIZZ</text>
+    <text x="49" y="172" fill="#f9faff" font-size="78" letter-spacing="-3.2" font-weight="700">Auchithya Danoj</text>
+    <text x="54" y="231" fill="#d1dcf4" font-size="29" font-weight="500">Full-stack development &amp; test automation</text>
+  </g>
+</svg>
